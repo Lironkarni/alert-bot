@@ -1,6 +1,5 @@
 import requests
 import time
-#fdsfdsfsdfsdf
 
 TOKEN = "7626617241:AAHhxyP-CESGTxyP1EdpMZcfIxAhyl7fu8E"
 CHAT_ID = "349705105"
